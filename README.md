@@ -1,5 +1,7 @@
 ## Project Title: EV Scooter Dashboard
 
+Project link: https://www.figma.com/design/SziEgMx7Mtyit8NBedVutj/ev-dashboard?node-id=24-14&t=PkPGbTQzN1BEaEHd-1
+
 **🚀 The Challenge**
 
 The goal of this design was to create a clean, intuitive digital interface for an electric vehicle (EV) system. The challenge was to simplify complex information—such as battery status, navigation, and connectivity—into a user-friendly dashboard that minimizes distraction while driving.
